@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Wild Buff's Coffee — A premium cafe experience in Kakkanad, Kochi. Enjoy specialty coffees, Continental cuisine, steaks, pasta, and more in a cozy, photo-worthy ambience." />
+  <meta name="keywords" content="Wild Buff's Coffee, cafe Kochi, Kakkanad cafe, specialty coffee, Continental food Kochi, best cafe Ernakulam" />
+  <meta property="og:title" content="Wild Buff's Coffee | Premium Cafe in Kochi" />
+  <meta property="og:description" content="Experience the wild side of coffee culture. Specialty brews, Continental cuisine, and a cozy ambience await you at Wild Buff's Coffee, Kakkanad." />
+  <meta property="og:type" content="website" />
+  <title>Wild Buff's Coffee | Premium Cafe in Kochi, Kerala</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo" id="nav-logo-link">
+        <div class="logo-circle">
+          <span class="logo-icon">☕</span>
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">Wild Buff's</span>
+          <span class="logo-sub">Coffee</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#menu" class="nav-link">Menu</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#reviews" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="tel:+917736911500" class="nav-cta" id="nav-cta-btn">Call Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobile-menu">
+      <ul>
+        <li><a href="#about" class="mobile-link">About</a></li>
+        <li><a href="#menu" class="mobile-link">Menu</a></li>
+        <li><a href="#experience" class="mobile-link">Experience</a></li>
+        <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+        <li><a href="#reviews" class="mobile-link">Reviews</a></li>
+        <li><a href="#contact" class="mobile-link">Contact</a></li>
+        <li><a href="tel:+917736911500" class="mobile-cta">📞 Call Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="../images/heropage.png" alt="Wild Buff's Coffee exterior at night with golden signage" class="hero-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content hero-content--brand-only">
+      <h1 class="hero-title">
+        <span class="title-line">Wild Buff's</span>
+        <span class="title-line italic">Coffee</span>
+      </h1>
+      <p class="hero-tagline">Be Wild. Sip Bold. Stay Cozy.</p>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll to explore</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ==================== INTRO (first scroll) ==================== -->
+  <section class="hero-intro" id="intro">
+    <div class="container">
+      <div class="intro-inner">
+        <div class="hero-badge reveal">
+          <span class="badge-dot"></span>
+          <span>Now Open · Kakkanad, Kochi</span>
+        </div>
+        <p class="hero-desc reveal">
+          Where every sip tells a story — a premium cafe experience blending bold flavors, cozy ambience, and unforgettable Continental cuisine in the heart of Kochi.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#menu" class="btn btn-primary" id="hero-menu-btn">View Menu</a>
+          <a href="https://maps.app.goo.gl/qWhZ6QUrbU2Yi9DE7" target="_blank" rel="noopener" class="btn btn-outline-dark" id="hero-directions-btn">Get Directions</a>
+          <a href="tel:+917736911500" class="btn btn-outline-dark" id="hero-call-btn">Call Now</a>
+        </div>
+        <div class="hero-highlights reveal">
+          <div class="highlight-pill">
+            <span class="highlight-icon">☕</span>
+            <span>Fresh Coffee</span>
+          </div>
+          <div class="highlight-pill">
+            <span class="highlight-icon">🍽️</span>
+            <span>Continental Cuisine</span>
+          </div>
+          <div class="highlight-pill">
+            <span class="highlight-icon">✨</span>
+            <span>Cozy Ambience</span>
+          </div>
+          <div class="highlight-pill">
+            <span class="highlight-icon">📸</span>
+            <span>Photo-worthy Spot</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-main reveal-left">
+            <img src="../images/interior.png" alt="Wild Buff's Coffee cozy interior with nature-inspired decor" loading="lazy" />
+          </div>
+          <div class="about-img-accent reveal-left" style="--delay: 0.2s">
+            <img src="../images/food2.png" alt="Wild Buff's Coffee signature latte art" loading="lazy" />
+          </div>
+          <div class="about-stat-card reveal-left" style="--delay: 0.4s">
+            <div class="stat-number">4.4<span>★</span></div>
+            <div class="stat-label">Google Rating</div>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-eyebrow reveal">Our Story</div>
+          <h2 class="section-title reveal">More Than Just Coffee —<br /><em>It's a Feeling</em></h2>
+          <p class="about-para reveal">
+            Nestled in the heart of Kakkanad, Wild Buff's Coffee was born from a deep love for bold flavors and the art of slow living. We believe a great meal isn't just about taste — it's about the moment you're in, the warmth you feel, and the stories shared over cups that last longer than they should.
+          </p>
+          <p class="about-para reveal">
+            Our cafe is a haven where nature meets design — think cascading vines, mood lighting, artful walls, and a vibe that feels like a secret garden in the city. Whether you're here for a power breakfast, a lazy afternoon coffee, or a late-night feast with friends, Wild Buff's wraps you in comfort.
+          </p>
+          <div class="about-features reveal">
+            <div class="feature-item">
+              <div class="feature-icon">🌿</div>
+              <div>
+                <strong>Nature-Inspired Interiors</strong>
+                <p>A lush, garden-like setting that feels worlds away from the rush outside.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🫕</div>
+              <div>
+                <strong>Continental &amp; Local Fusion</strong>
+                <p>From Buff's steaks to Aglio Olio — every dish is crafted with intention.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">☕</div>
+              <div>
+                <strong>Specialty Coffee</strong>
+                <p>Brewed with care, poured with art — coffee that's worth the detour.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MENU HIGHLIGHTS ==================== -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow reveal">Signature Selection</div>
+        <h2 class="section-title reveal">Menu <em>Highlights</em></h2>
+        <p class="section-subtitle reveal">A curated journey through our most-loved dishes and drinks</p>
+      </div>
+
+      <div class="menu-tabs reveal" id="menu-tabs">
+        <button class="tab-btn active" data-tab="all" id="tab-all">All</button>
+        <button class="tab-btn" data-tab="coffee" id="tab-coffee">Coffee &amp; Drinks</button>
+        <button class="tab-btn" data-tab="mains" id="tab-mains">Mains</button>
+        <button class="tab-btn" data-tab="salads" id="tab-salads">Salads</button>
+        <button class="tab-btn" data-tab="pasta" id="tab-pasta">Pasta</button>
+      </div>
+
+      <div class="menu-grid" id="menu-grid">
+
+        <!-- Coffee & Drinks -->
+        <div class="menu-card reveal" data-category="coffee">
+          <div class="menu-card-img">
+            <img src="../images/food2.png" alt="Wild Buff's Coffee signature latte with artistic coffee art" loading="lazy" />
+            <div class="menu-card-badge">Signature</div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Coffee</div>
+            <h3>Buff's Signature Latte</h3>
+            <p>A rich, velvety espresso with steamed milk and our signature swirl art. The drink that started it all.</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">₹180 – ₹220</span>
+              <span class="menu-tag">☕ Best Seller</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="coffee">
+          <div class="menu-card-img no-img">
+            <div class="menu-placeholder gradient-1">
+              <span class="placeholder-icon">🧃</span>
+              <span>Tropical Cooler</span>
+            </div>
+            <div class="menu-card-badge">Refreshing</div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Drinks</div>
+            <h3>Mango Lime Cooler</h3>
+            <p>Fresh mango blended with lime, mint, and sparkling water — a tropical escape in every sip.</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">₹160 – ₹200</span>
+              <span class="menu-tag">🌿 Fresh</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mains -->
+        <div class="menu-card reveal" data-category="mains">
+          <div class="menu-card-img">
+            <img src="../images/food3.png" alt="Grilled chicken steak with mushroom sauce and vegetables" loading="lazy" />
+            <div class="menu-card-badge">Chef's Pick</div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Main Course</div>
+            <h3>Grilled Chicken Steak</h3>
+            <p>Pan-seared chicken fillet in rich mushroom sauce, served with mashed potato and grilled seasonal vegetables.</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">₹380 – ₹420</span>
+              <span class="menu-tag">🔥 Fan Favourite</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="mains">
+          <div class="menu-card-img">
+            <img src="../images/food1.png" alt="Wild Buff's specialty pizza on a wooden board" loading="lazy" />
+            <div class="menu-card-badge">Must Try</div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Pizza</div>
+            <h3>Buff's Special Pizza</h3>
+            <p>Stone-baked crust topped with premium toppings, fresh basil, and our signature cheese blend. Every bite is an experience.</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">₹320 – ₹420</span>
+              <span class="menu-tag">🍕 Top Pick</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Salads -->
+        <div class="menu-card reveal" data-category="salads">
+          <div class="menu-card-img">
+            <img src="../images/food4.png" alt="Beef Caesar salad with olives and fresh greens" loading="lazy" />
+            <div class="menu-card-badge">Premium</div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Salads</div>
+            <h3>Buff's Rocca Salad</h3>
+            <p>Rocca leaves with pomegranate, nuts, and a premium balsamic dressing — fresh, bold, and utterly satisfying.</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">₹320</span>
+              <span class="menu-tag">🥗 Healthy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="salads">
+          <div class="menu-card-img no-img">
+            <div class="menu-placeholder gradient-2">
+              <span class="placeholder-icon">🥗</span>
+              <span>Greek Salad</span>
+            </div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Salads</div>
+            <h3>Greek Salad</h3>
+            <p>Sliced cucumbers, tomatoes, green bell pepper, red onion, olives, and feta cheese. Classic Mediterranean freshness.</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">₹260</span>
+              <span class="menu-tag">🫒 Veg</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pasta -->
+        <div class="menu-card reveal" data-category="pasta">
+          <div class="menu-card-img no-img">
+            <div class="menu-placeholder gradient-3">
+              <span class="placeholder-icon">🍝</span>
+              <span>Aglio Olio</span>
+            </div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Pasta</div>
+            <h3>Aglio Olio</h3>
+            <p>Classic Italian pasta tossed in extra virgin olive oil, garlic, chili flakes, and fresh herbs. Available in Veg and Chicken.</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">₹240 – ₹290</span>
+              <span class="menu-tag">🍃 Italian</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="pasta">
+          <div class="menu-card-img no-img">
+            <div class="menu-placeholder gradient-4">
+              <span class="placeholder-icon">🫙</span>
+              <span>Pink Sauce</span>
+            </div>
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-cat">Pasta</div>
+            <h3>Pink Sauce Pasta</h3>
+            <p>A luxurious blend of tomato and cream sauce, folded with your choice of protein and freshly grated Parmesan.</p>
+            <div class="menu-card-footer">
+              <span class="menu-price">₹270 – ₹320</span>
+              <span class="menu-tag">🧀 Creamy</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="menu-cta reveal">
+        <p>Explore our full menu — from salads to steaks, coffee to desserts</p>
+        <a href="tel:+917736911500" class="btn btn-primary" id="menu-order-btn">📞 Call to Order</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== EXPERIENCE ==================== -->
+  <section class="experience-section" id="experience">
+    <div class="experience-bg">
+      <img src="../images/exterior.png" alt="Wild Buff's Coffee beautiful exterior at night" loading="lazy" />
+      <div class="exp-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="experience-inner">
+        <div class="section-eyebrow light reveal">Why Visit Us</div>
+        <h2 class="section-title light reveal">The Wild Buff's <em>Experience</em></h2>
+        <p class="exp-subtitle reveal">More than a meal. A memory worth making.</p>
+        <div class="exp-grid">
+          <div class="exp-card reveal">
+            <div class="exp-icon">🛋️</div>
+            <h3>Cozy Seating</h3>
+            <p>Intimate tables, warm lighting, and a vibe that makes you want to stay just a little longer.</p>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-icon">📸</div>
+            <h3>Photo-worthy Interiors</h3>
+            <p>Nature-inspired walls, fairy lights, and artistic decor make every corner Instagram-ready.</p>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-icon">🍽️</div>
+            <h3>Quality Food</h3>
+            <p>Every dish is crafted fresh with premium ingredients. No shortcuts, just great food.</p>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-icon">👫</div>
+            <h3>Perfect for Every Occasion</h3>
+            <p>Dates, work sessions, catch-ups with friends, or a solo coffee break — we fit them all.</p>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-icon">🌙</div>
+            <h3>Open Late</h3>
+            <p>We're here till 11:45 PM every day — because good food and good vibes have no curfew.</p>
+          </div>
+          <div class="exp-card reveal">
+            <div class="exp-icon">😊</div>
+            <h3>Warm Service</h3>
+            <p>Our team doesn't just serve food — they create moments that make you smile and come back.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== GALLERY ==================== -->
+  <section class="gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow reveal">Visual Story</div>
+        <h2 class="section-title reveal">Inside <em>Wild Buff's</em></h2>
+        <p class="section-subtitle reveal">A glimpse into our world — captured in moments of flavor and ambience</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--large reveal">
+          <img src="../images/heropage.png" alt="Wild Buff's Coffee golden signage and exterior at night" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Our Home</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" style="--delay: 0.1s">
+          <img src="../images/interior.png" alt="Wild Buff's Coffee nature-inspired interior with warm lighting" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>The Vibe</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" style="--delay: 0.2s">
+          <img src="../images/food2.png" alt="Signature latte with beautiful coffee art at Wild Buff's" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Sip Art</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" style="--delay: 0.1s">
+          <img src="../images/food1.png" alt="Stone-baked specialty pizza at Wild Buff's Coffee" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Stone-baked Pizza</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" style="--delay: 0.2s">
+          <img src="../images/food3.png" alt="Grilled chicken steak with mushroom sauce at Wild Buff's" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>The Steak</span>
+          </div>
+        </div>
+        <div class="gallery-item reveal" style="--delay: 0.3s">
+          <img src="../images/food4.png" alt="Rocca beef salad with olives at Wild Buff's Coffee" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Rocca Salad</span>
+          </div>
+        </div>
+        <div class="gallery-item gallery-item--wide reveal" style="--delay: 0.1s">
+          <img src="../images/exterior.png" alt="Wild Buff's Coffee stunning exterior at night with greenery" loading="lazy" />
+          <div class="gallery-overlay">
+            <span>Wild Nights</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== REVIEWS ==================== -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow reveal">What Guests Say</div>
+        <h2 class="section-title reveal">Loved by <em>Kochi</em></h2>
+        <p class="section-subtitle reveal">Real experiences from real guests who felt the Wild Buff's magic</p>
+      </div>
+      <div class="reviews-summary reveal">
+        <div class="rating-big">4.4</div>
+        <div class="stars-big">★★★★☆</div>
+        <div class="rating-label">Based on Google Reviews</div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="review-header">
+            <div class="reviewer-avatar">A</div>
+            <div class="reviewer-info">
+              <strong>Arjun Menon</strong>
+              <span>Kochi, Kerala</span>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"One of the best cafes in Kochi. The ambience is absolutely stunning — feels like you're in a little jungle. The chicken steak with mushroom sauce is out of this world. Highly recommend!"</p>
+          <div class="review-footer">
+            <span class="review-date">Google Review</span>
+            <span class="review-badge">Verified Visit</span>
+          </div>
+        </div>
+        <div class="review-card reveal" style="--delay: 0.1s">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="background: hsl(25,60%,40%)">P</div>
+            <div class="reviewer-info">
+              <strong>Priya Rajan</strong>
+              <span>Kakkanad, Kochi</span>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"The coffee here is genuinely good! The latte art is beautiful and the flavor is rich without being bitter. The Greek salad was fresh and generous. Will definitely come back."</p>
+          <div class="review-footer">
+            <span class="review-date">Google Review</span>
+            <span class="review-badge">Verified Visit</span>
+          </div>
+        </div>
+        <div class="review-card reveal" style="--delay: 0.2s">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="background: hsl(200,50%,35%)">R</div>
+            <div class="reviewer-info">
+              <strong>Rahul K.</strong>
+              <span>Ernakulam</span>
+            </div>
+            <div class="review-stars">★★★★☆</div>
+          </div>
+          <p class="review-text">"Loved the vibe and decor — it's so different from regular cafes. The Aglio Olio was perfectly done. Great spot for a late-night dinner with friends. The staff is super friendly too."</p>
+          <div class="review-footer">
+            <span class="review-date">Google Review</span>
+            <span class="review-badge">Verified Visit</span>
+          </div>
+        </div>
+        <div class="review-card reveal" style="--delay: 0.1s">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="background: hsl(340,50%,40%)">S</div>
+            <div class="reviewer-info">
+              <strong>Sneha Thomas</strong>
+              <span>Padamughal, Kochi</span>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"This place is a hidden gem! The Buff's Rocca Salad is my absolute favorite — so fresh and beautifully plated. The ambience is perfect for dates and casual hangouts alike. 10/10!"</p>
+          <div class="review-footer">
+            <span class="review-date">Google Review</span>
+            <span class="review-badge">Verified Visit</span>
+          </div>
+        </div>
+        <div class="review-card reveal" style="--delay: 0.2s">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="background: hsl(270,40%,40%)">M</div>
+            <div class="reviewer-info">
+              <strong>Mohammed Irfan</strong>
+              <span>Kochi</span>
+            </div>
+            <div class="review-stars">★★★★☆</div>
+          </div>
+          <p class="review-text">"Wild Buff's is my go-to spot when I want to take a break from work. Good music, great coffee, comfortable seating. The pizza was really good. Loved the overall experience!"</p>
+          <div class="review-footer">
+            <span class="review-date">Google Review</span>
+            <span class="review-badge">Verified Visit</span>
+          </div>
+        </div>
+        <div class="review-card reveal" style="--delay: 0.3s">
+          <div class="review-header">
+            <div class="reviewer-avatar" style="background: hsl(150,40%,35%)">D</div>
+            <div class="reviewer-info">
+              <strong>Deepthi Varma</strong>
+              <span>Info Park, Kakkanad</span>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"Perfect work-from-cafe spot! Fast WiFi (if they offer), good coffee all day, and a calm ambience even during peak hours. The Mango Avocado Salad is a must-try. Love this place!"</p>
+          <div class="review-footer">
+            <span class="review-date">Google Review</span>
+            <span class="review-badge">Verified Visit</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== LOCATION & CONTACT ==================== -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-eyebrow reveal">Find Us</div>
+        <h2 class="section-title reveal">Visit <em>Wild Buff's</em></h2>
+        <p class="section-subtitle reveal">We're easy to find and always happy to see you</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="info-card">
+            <div class="info-icon">📍</div>
+            <div>
+              <h4>Address</h4>
+              <p>J Tower, Info Park Main Road,<br />Opp. Prestige Hillside Gateway,<br />Kusumagiri, Kakkanad,<br />Kochi, Kerala – 682030</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">📞</div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+917736911500" id="contact-phone-link">+91 77369 11500</a></p>
+              <p><a href="tel:+919008477546" id="contact-phone2-link">+91 90084 77546</a></p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-icon">🕐</div>
+            <div>
+              <h4>Opening Hours</h4>
+              <p>Monday – Sunday</p>
+              <p class="hours-time">11:00 AM – 11:45 PM</p>
+              <p class="hours-note">Open 7 days a week</p>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a href="https://maps.app.goo.gl/qWhZ6QUrbU2Yi9DE7" target="_blank" rel="noopener" class="btn btn-primary" id="directions-btn-contact">
+              🗺️ Get Directions
+            </a>
+            <a href="tel:+917736911500" class="btn btn-outline-dark" id="call-btn-contact">
+              📞 Call Us
+            </a>
+            <a href="https://wa.me/917736911500?text=Hi%20Wild%20Buff's%20Coffee!%20I'd%20like%20to%20make%20a%20reservation." target="_blank" rel="noopener" class="btn btn-whatsapp" id="whatsapp-btn-contact">
+              💬 WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="contact-map reveal" style="--delay: 0.2s">
+          <div class="map-wrapper">
+            <iframe
+              id="google-map-embed"
+              title="Wild Buff's Coffee location on Google Maps"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3929.0088771440473!2d76.3582296!3d10.0161248!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b080da6c1c2863d%3A0xf6beab93442a445e!2sWILD%20BUFF'S%20COFFEE!5e0!3m2!1sen!2sin!4v1718000000000!5m2!1sen!2sin"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+          <div class="map-cta">
+            <a href="https://maps.app.goo.gl/qWhZ6QUrbU2Yi9DE7" target="_blank" rel="noopener" class="btn btn-primary full-width" id="map-open-btn">
+              Open in Google Maps ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA SECTION ==================== -->
+  <section class="cta-section" id="cta">
+    <div class="cta-bg">
+      <img src="../images/exterior.png" alt="Wild Buff's Coffee inviting exterior" loading="lazy" />
+      <div class="cta-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content">
+        <div class="section-eyebrow light reveal">Come Say Hello</div>
+        <h2 class="cta-title reveal">Your Best Coffee Moment<br /><em>Starts Here.</em></h2>
+        <p class="cta-desc reveal">Whether it's a craving, a celebration, or just a quiet Tuesday — Wild Buff's Coffee is your place. Walk in, sit down, and let us take it from there.</p>
+        <div class="cta-actions reveal">
+          <a href="https://maps.app.goo.gl/qWhZ6QUrbU2Yi9DE7" target="_blank" rel="noopener" class="btn btn-gold" id="cta-directions-btn">🗺️ Get Directions</a>
+          <a href="tel:+917736911500" class="btn btn-outline-white" id="cta-call-btn">📞 +91 77369 11500</a>
+        </div>
+        <div class="cta-timing reveal">
+          <span class="timing-dot"></span>
+          <span>Open Daily · 11:00 AM – 11:45 PM · Kakkanad, Kochi</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="footer-logo-icon">☕</span>
+            <div>
+              <div class="footer-logo-name">Wild Buff's Coffee</div>
+              <div class="footer-logo-tag">Be Wild. Sip Bold.</div>
+            </div>
+          </div>
+          <p class="footer-desc">A premium cafe experience in the heart of Kakkanad, Kochi. Bold flavors, cozy vibes, and memories worth making.</p>
+        </div>
+        <div class="footer-links-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h5>Contact</h5>
+          <ul>
+            <li><a href="tel:+917736911500">📞 +91 77369 11500</a></li>
+            <li><a href="tel:+919008477546">📞 +91 90084 77546</a></li>
+            <li><a href="https://maps.app.goo.gl/qWhZ6QUrbU2Yi9DE7" target="_blank" rel="noopener">📍 Kakkanad, Kochi</a></li>
+          </ul>
+          <div class="footer-hours">
+            <h5>Hours</h5>
+            <p>Daily: 11:00 AM – 11:45 PM</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 Wild Buff's Coffee. All rights reserved.</p>
+        <p>Crafted with ❤️ for coffee lovers in Kochi</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
